@@ -24,3 +24,11 @@ A real-time, low-cost computer-vision-controlled bionic hand built under **$28 (
 * Upgrade mechanical structure using 3D-printed components for smoother joint articulation.
 * Add closed-loop tactile/force feedback for delicate object grasping.
 * Simulate kinematics and control policies in **ROS 2 / MuJoCo**.
+
+## Build Journey & Mechanical Tutorials
+* 🎥 **Full Engineering Journey & Prototype Test:** [Watch on YouTube](https://youtu.be/4uMe0hjH7_U?si=O7glBepOlAU7yxte) *(Shows the full build process and real-world test; software tracking runs smoothly while mechanical precision is limited by foamboard friction—to be upgraded in v2).*
+* 🛠️ **DIY Foamboard Pulleys Tutorial:** [Watch on YouTube](https://youtu.be/sVGXt8bxHdw?si=t8r79mJDGlAma9_I)
+* 🦾 **DIY Foamboard Fingers Tutorial:** [Watch on YouTube](https://youtu.be/BzAy1YMw-i8?si=IrUCDz43EznG0mUi)
+
+
+
