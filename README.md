@@ -16,6 +16,8 @@ A real-time, low-cost computer-vision-controlled bionic hand built under **$28 (
 ## Repository Contents
 * `hndtrk.py` — Python script for real-time webcam hand tracking and finger-angle calculation.
 * `handtrackfinalardide.ino` — Arduino firmware for receiving serial finger data and actuating the servo motors.
+* - `Bionic Hand V1 Dhruv Dandawate_20260325_110058_0000.pdf` — Complete project documentation including circuit schematics and Bill of Materials (BOM) cost analysis (< $28).
+- `requirements.txt` — Python dependencies required to run the vision tracking script.
 
 
 ---
@@ -30,7 +32,6 @@ A real-time, low-cost computer-vision-controlled bionic hand built under **$28 (
 * 🛠️ **DIY Foamboard Pulleys Tutorial:** [Watch on YouTube](https://youtu.be/sVGXt8bxHdw?si=t8r79mJDGlAma9_I)
 * 🦾 **DIY Foamboard Fingers Tutorial:** [Watch on YouTube](https://youtu.be/BzAy1YMw-i8?si=IrUCDz43EznG0mUi)
 
-- `Bionic Hand V1 Dhruv Dandawate_20260325_110058_0000.pdf` — Complete project documentation including circuit schematics and Bill of Materials (BOM) cost analysis (< $28).
-- `requirements.txt` — Python dependencies required to run the vision tracking script.
+
 
 
