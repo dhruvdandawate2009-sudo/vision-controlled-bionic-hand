@@ -2,7 +2,7 @@
 
 A real-time, low-cost computer-vision-controlled bionic hand built under **$28 (~₹2,300)** using a standard laptop webcam instead of expensive EMG or flex sensors.
 
-📖 **Full Step-by-Step Build & Cost Analysis:** [Read on Instructables]([https://instructables.com](https://www.instructables.com/A-16-Year-Old-Makes-a-Vision-Sensor-Bionic-Hand-Un/))
+📖 **Full Step-by-Step Build & Cost Analysis:** [Read on Instructables] ([https://instructables.com](https://www.instructables.com/A-16-Year-Old-Makes-a-Vision-Sensor-Bionic-Hand-Un/))
 
 ---
 
